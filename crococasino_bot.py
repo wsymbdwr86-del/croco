@@ -1,5 +1,5 @@
 """
-AZAR CROCO (@Croro1246bot) - Standalone Dual Telegram Bot
+Black CROCO (@blackcroco_bot) - Standalone Dual Telegram Bot
 يشمل: قائمة الأدمن، البونص الترحيبي، الأكواد، الحظر وفك الحظر، إحصائيات المستخدمين، وإدارة طلبات الشحن والسحب عبر البوت الثاني.
 المتطلبات: pip install pyTelegramBotAPI
 """
@@ -13,8 +13,8 @@ from telebot import types
 
 MAIN_BOT_TOKEN = "YOUR_MAIN_BOT_TOKEN"
 FINANCE_BOT_TOKEN = "YOUR_SECOND_FINANCE_BOT_TOKEN"
-FINANCE_ADMIN_CHAT_ID = "8112633475"
-ADMIN_IDS = {"8112633475"}
+FINANCE_ADMIN_CHAT_ID = "7110803688"
+ADMIN_IDS = {"7110803688"}
 CURRENCY = "ل.س"
 
 bot = telebot.TeleBot(MAIN_BOT_TOKEN)
